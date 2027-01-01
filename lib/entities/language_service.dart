@@ -14,6 +14,7 @@ class LanguageService {
   static const Map<String, String> supportedLocales = {
     'en': 'English',
     'de': 'Deutsch (German)',
+    'eo': 'Esperanto (Esperanto)',
     'es': 'Español (Spanish)',
     'fa': 'فارسی (Persian)',
     'fr': 'Français (French)',
@@ -51,6 +52,7 @@ class LanguageService {
 
   static const Map<String, String> localeCountryCode = {
     'en': 'usa',
+    'eo': 'fra',
     'de': 'deu',
     'es': 'esp',
     'fa': 'irn',
